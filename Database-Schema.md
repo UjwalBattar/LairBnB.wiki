@@ -49,8 +49,8 @@ BOOKINGS
 |     booker_id        |   integer    |        ?           |
 |      host_id         |   integer    |     not_null       |
 |     listing_id       |   integer    |     not_null       |
-|      from_date       |   datetime   |     not_null       |
-|       to_date        |   datetime   |     not_null       |
+|      from_date       |     date     |     not_null       |
+|       to_date        |     date     |     not_null       |
 |     created_at       |   datetime   |     not_null       |
 |     updated_at       |   datetime   |     not_null       |
 

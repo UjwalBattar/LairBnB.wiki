@@ -4,8 +4,8 @@ BairBnB (Name subject to change to => "LairBnB") is an AirBnB inspired website w
 
 [LairBnB Heroku](https://lair-b-n-b.herokuapp.com/)
 
-+ [MVP List](https://github.com/UjwalBattar/BairBnB/wiki/MVP-List)
-+ [Database Schema](https://github.com/UjwalBattar/BairBnB/wiki/Database-Schema)
-+ [Routes](https://github.com/UjwalBattar/BairBnB/wiki/Routes)
-+ [Sample State](https://github.com/UjwalBattar/BairBnB/wiki/Sample-State)
-+ [Component Hierarchy with Wireframes](https://github.com/UjwalBattar/BairBnB/wiki/Component-Hierarchy-with-Wireframes)
++ [MVP List](https://github.com/UjwalBattar/LairBnB/wiki/MVP-List)
++ [Database Schema](https://github.com/UjwalBattar/LairBnB/wiki/Database-Schema)
++ [Routes](https://github.com/UjwalBattar/LairBnB/wiki/Routes)
++ [Sample State](https://github.com/UjwalBattar/LairBnB/wiki/Sample-State)
++ [Component Hierarchy with Wireframes](https://github.com/UjwalBattar/LairBnB/wiki/Component-Hierarchy-with-Wireframes)

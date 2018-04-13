@@ -10,7 +10,7 @@
 
 5. **Bookings**
 * Check in & Check out (calendar)
-* Availability
+* Index of Bookings
 * Form to send host a request
 
 6. **Search**
